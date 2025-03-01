@@ -8,10 +8,12 @@ User log in:
 1. Generate: 
 - Select a topic tag
 - Choose:  Upload from computer | Drive | Existing 
+
 1.1 User gen flashcards:
 - Choose flashcards settings: 
 - Generate into tag (make sure not duplicated): content and answer
 - Review before adding
+
 1.2 User gen quizzes:
 - Choose type of quiz: multiple choice, free response, fill in the blank, true/false
 - Generate into tag: content and answer
